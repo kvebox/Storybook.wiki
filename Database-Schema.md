@@ -9,8 +9,8 @@
 |      email      |   string  |   not null  |
 | password_digest |   string  |   not null  |
 |  session_token  |   string  |   not null  |
-|     birthday    |   string  |             |
-|      gender     |   string  |             |
+|     birthday    |   string  |      not null       |
+|      gender     |   string  |     not null        |
 
 * index: email, unique
 
