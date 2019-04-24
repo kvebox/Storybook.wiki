@@ -1,5 +1,5 @@
-### User Model
-
+### `User Model`
+```ruby
 \# User has many friends
 has_many: friends,
 through:
@@ -22,6 +22,7 @@ has_many: :likes,
 primary_key: :id,
 foreign_key: :user_id, 
 class_name: :Like
+```
 
 ### Friend Model
 
@@ -31,3 +32,4 @@ class_name: :Like
 ### Comment Model
 
 ### Like Model
+
