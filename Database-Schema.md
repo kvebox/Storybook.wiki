@@ -1,7 +1,7 @@
 # Database Schema
 
-### Users
-|   Column Name   | Data Type |   Content   |
+### `Users`
+|   column_name   | data_type |   content   |
 |:---------------:|:---------:|:-----------:|
 |        id       |  integer  | primary key |
 |    first_name   |   string  |   not null  |
@@ -12,40 +12,65 @@
 |     birthday    |   string  |             |
 |      gender     |   string  |             |
 
-### Friends
-| Column Name | Data Type |   Content   |
+* index: email, unique
+
+***
+
+
+### `Friends`
+|   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
 |  user_1_id  |  integer  |   not null  |
 |  user_2_id  |  integer  |   not null  |
 
-### Posts
-| Column Name | Data Type |   Content   |
+* index user_1_id
+* index user_2_id
+
+***
+
+### `Posts`
+|   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
 |  author_id  |  integer  |   not null  |
 |     body    |    text   |   not null  |
 
-### Comments
-| Column Name | Data Type |   Content   |
+* index author_id
+
+***
+
+### `Comments`
+|   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
 |   user_id   |  integer  |   not null  |
 |   post_id   |  integer  |   not null  |
 |     body    |    text   |   not null  |
 
-### Likes
-| Column Name | Data Type |   Content   |
+* index user_id
+* index post_id 
+
+***
+
+### `Likes`
+|   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
 |   user_id   |  integer  |   not null  |
 |   post_id   |  integer  |             |
 |  comment_id |    text   |             |
 
-### Messages
-### Albums
-### Notification
-### Pages
-### Stories
+* index user_id 
+* index post_id 
+* index comment_id 
+
+***
+
+### `Messages`
+### `Albums`
+### `Notification`
+### `Pages`
+### `Stories`
 
 
