@@ -1,127 +1,51 @@
 # Database Schema
 
 ### Users
-{| class="wikitable"
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Column Name
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Data Type
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Content
-|-
-| style="text-align: center; font-family:serif !important;;" | id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | primary key
-|-
-| style="text-align: center; font-family:serif !important;;" | first_name
-| style="text-align: center; font-family:serif !important;;" | string
-| style="text-align: center; font-family:serif !important;;" | not null
-|-
-| style="text-align: center;" | last_name
-| style="text-align: center;" | string
-| style="text-align: center;" | not null
-|-
-| style="text-align: center;" | email
-| style="text-align: center;" | string
-| style="text-align: center;" | not null
-|-
-| style="text-align: center;" | password_digest
-| style="text-align: center;" | string
-| style="text-align: center;" | not null
-|-
-| style="text-align: center;" | session_token
-| style="text-align: center;" | string
-| style="text-align: center;" | not null
-|-
-| style="text-align: center; font-family:serif !important;;" | gender
-| style="text-align: center; font-family:serif !important;;" | string
-| style="text-align: center; font-family:Tahoma, Geneva, sans-serif !important;;" | 
-|-
-| style="text-align: center;" | birthday
-| style="text-align: center;" | string
-| style="text-align: center;" | 
-|}
+|   Column Name   | Data Type |   Content   |
+|:---------------:|:---------:|:-----------:|
+|        id       |  integer  | primary key |
+|    first_name   |   string  |   not null  |
+|    last_name    |   string  |   not null  |
+|      email      |   string  |   not null  |
+| password_digest |   string  |   not null  |
+|  session_token  |   string  |   not null  |
+|     birthday    |   string  |             |
+|      gender     |   string  |             |
 
 ### Friends
-{| class="wikitable"
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Column Name
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Data Type
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Content
-|-
-| style="text-align: center; font-family:serif !important;;" | id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | primary key
-|-
-| style="text-align: center; font-family:serif !important;;" | friender_id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | not null
-|-
-| style="text-align: center;" | friended_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | not null
-|}
-
+| Column Name | Data Type |   Content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|  user_1_id  |  integer  |   not null  |
+|  user_2_id  |  integer  |   not null  |
 
 ### Posts
-{| class="wikitable"
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Column Name
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Data Type
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Content
-|-
-| style="text-align: center; font-family:serif !important;;" | id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | primary key
-|-
-| style="text-align: center; font-family:serif !important;;" | author_id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | not null
-|-
-| style="text-align: center;" | body
-| style="text-align: center;" | text+
-| style="text-align: center;" | 
-|}
+| Column Name | Data Type |   Content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|  author_id  |  integer  |   not null  |
+|     body    |    text   |   not null  |
 
 ### Comments
-{| class="wikitable"
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Column Name
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Data Type
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Content
-|-
-| style="text-align: center; font-family:serif !important;;" | id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | primary key
-|-
-| style="text-align: center; font-family:serif !important;;" | user_id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | not null
-|-
-| style="text-align: center;" | post_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | not null
-|-
-| style="text-align: center;" | comment_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | 
-|}
+| Column Name | Data Type |   Content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|   user_id   |  integer  |   not null  |
+|   post_id   |  integer  |   not null  |
+|     body    |    text   |   not null  |
 
 ### Likes
-{| class="wikitable"
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Column Name
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Data Type
-! style="text-align: center; font-weight:bold; font-family:serif !important;;" | Content
-|-
-| style="text-align: center; font-family:serif !important;;" | id
-| style="text-align: center; font-family:serif !important;;" | integer
-| style="text-align: center; font-family:serif !important;;" | primary key
-|-
-| style="text-align: center;" | user_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | 
-|-
-| style="text-align: center;" | post_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | 
-|-
-| style="text-align: center;" | comment_id
-| style="text-align: center;" | integer
-| style="text-align: center;" | 
-|}
+| Column Name | Data Type |   Content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|   user_id   |  integer  |   not null  |
+|   post_id   |  integer  |             |
+|  comment_id |    text   |             |
+
+### Messages
+### Albums
+### Notification
+### Pages
+### Stories
 
 
