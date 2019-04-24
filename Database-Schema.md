@@ -44,7 +44,7 @@
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
-|   user_id   |  integer  |   not null  |
+|   author_id   |  integer  |   not null  |
 |   post_id   |  integer  |   not null  |
 |     body    |    text   |   not null  |
 
