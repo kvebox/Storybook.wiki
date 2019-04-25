@@ -11,6 +11,7 @@
 |  session_token  |   string  |   not null  |
 |     birthday    |   string  |      not null       |
 |      gender     |   string  |     not null        |
+|      bio     |   text  |             |
 
 * index: email, unique
 
@@ -23,10 +24,22 @@
 |      id     |  integer  | primary key |
 |  friender_id  |  integer  |   not null  |
 |  friended_id  |  integer  |   not null  |
-|  pending  |  boolean  |   not null  |
 
 * index friender_id
 * index friended_id
+
+***
+
+
+### `friend_requests`
+|   column_name   | data_type |   content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|  requestor_id  |  integer  |   not null  |
+|  requested_id  |  integer  |   not null  |
+
+* index requestor_id
+* index requested_id
 
 ***
 
@@ -61,10 +74,18 @@
 |   user_id   |  integer  |   not null  |
 |   post_id   |  integer  |             |
 |  comment_id |    text   |             |
+|  photo_id |    text   |             |
 
 * index user_id 
 * index post_id 
+* index photo_id
 * index comment_id 
+
+### `photo`
+|   column_name   | data_type |   content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|   user_id   |  integer  |   not null  |
 
 ***
 ***
@@ -79,7 +100,7 @@
 * index user_1_id
 * index user_2_id
 
-### `photo`
+
 ### `notification`
 ### `page`
 ### `story`
