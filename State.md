@@ -5,43 +5,61 @@
       1: {
         id: 1,
         email: "vj@gmail.com",
+        first_name: "Victoria",
+        last_name: "J",
+        birthday: "1/1/11",
+        gender: "F",
         authoredPostIds: [1, 3],        
       },
       2: {
         id: 2,
         username: "ei@gmail.com",
+        first_name: "Emory",
+        last_name: "I",
+        birthday: "2/2/22",
+        gender: "M",
+        bio: "bird"
         authoredPostIds: [2],
+        likedPostIds: [1,3]
       }
     },
     posts: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "hello world",
+        authorId: 1,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        body: "good morning",
+        authorId: 2,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "farewell child",
+        authorId: 1,
       }
     },
-    chirpLikes: {
+    comments: {
       1: {
-        likerId: 11,
-        chirpId: 1,
+        id: 1,
+        body: "oh no",
+        commenterId: 1,
+        postId: 2,
       },
+    },
+    likes: {
       1: {
-        likerId: 25,
-        chirpId: 1,
+        likerId: 1,
+        postId: 2,
+      },
+      2: {
+        likerId: 2,
+        postId: 1,
       },
       3: {
-        likerId: 25,
-        chirpId: 3,
+        likerId: 2,
+        postId: 3,
       },
     }
   },
@@ -50,7 +68,9 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    birthday: ["is not a valid birthday"],
+    signup: ["{ } is required"],
+    postForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
