@@ -1,6 +1,6 @@
 # Database Schema
 
-### `Users`
+### `user`
 |   column_name   | data_type |   content   |
 |:---------------:|:---------:|:-----------:|
 |        id       |  integer  | primary key |
@@ -17,19 +17,20 @@
 ***
 
 
-### `Friends`
+### `friend`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
-|  user_1_id  |  integer  |   not null  |
-|  user_2_id  |  integer  |   not null  |
+|  friender_id  |  integer  |   not null  |
+|  friended_id  |  integer  |   not null  |
+|  pending  |  boolean  |   not null  |
 
-* index user_1_id
-* index user_2_id
+* index friender_id
+* index friended_id
 
 ***
 
-### `Posts`
+### `post`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
@@ -40,7 +41,7 @@
 
 ***
 
-### `Comments`
+### `comment`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
@@ -48,12 +49,12 @@
 |   post_id   |  integer  |   not null  |
 |     body    |    text   |   not null  |
 
-* index user_id
+* index author_id
 * index post_id 
 
 ***
 
-### `Likes`
+### `like`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
@@ -66,11 +67,21 @@
 * index comment_id 
 
 ***
+***
 
-### `Messages`
-### `Albums`
-### `Notification`
-### `Pages`
-### `Stories`
+### `message`
+|   column_name   | data_type |   content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|   user_1_id   |  integer  |   not null  |
+|   user_2_id   |  integer  |    not null         |
+
+* index user_1_id
+* index user_2_id
+
+### `photo`
+### `notification`
+### `page`
+### `story`
 
 
