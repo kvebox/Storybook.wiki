@@ -46,7 +46,7 @@
         body: "oh no",
         commenterId: 1,
         postId: 2,
-      },
+      }
     },
     likes: {
       1: {
@@ -55,7 +55,7 @@
       },
       2: {
         likerId: 2,
-        postId: 1,
+        commentId: 1,
       },
       3: {
         likerId: 2,
