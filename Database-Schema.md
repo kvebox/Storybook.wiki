@@ -116,6 +116,7 @@
 |:-----------:|:---------:|:-----------:|
 |      `id`     |  integer  | primary key |
 |   `album_id`   |  integer  |   not null, indexed, foreign key  |
+|   `url`   |  string  |   not null  |
 |      `created_at`     |   datetime  |     not null        |
 |      `updated_at`     |   datetime  |     not null        |
 
