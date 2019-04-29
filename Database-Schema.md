@@ -103,7 +103,7 @@
 ### `albums`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
-|      id     |  integer  | primary key |
+|      `id`     |  integer  | primary key |
 |   `author_id`   |  integer  |   not null, indexed, foreign key  |
 |      `created_at`     |   datetime  |     not null        |
 |      `updated_at`     |   datetime  |     not null        |
