@@ -1,6 +1,7 @@
 ### 0. Schedule + revisions! (4/28/2019, 2 days)
-* 
+* Project Proposal
 * Wireframes
+* Edits
 
 ### 1. Hosting on Heroku (4/30/2019)
 
