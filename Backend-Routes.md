@@ -23,11 +23,11 @@
 * `POST /api/posts/:post_id/comments` - post a comment on a post
 * `PATCH /api/posts/:post_id/comments/:id` - edit a comment on a post
 * `DELETE /api/posts/:post_id/comments/:id` - delete a comment on a post
-* `GET /api/albums/:album_id/photo_id/comments` - returns relevant comments on a photo
-* `GET /api/albums/:album_id/photo_id/comments/:id` - returns a comment on a photo
-* `POST /api/albums/:album_id/photo_id/comments` - post a comment on a photo
-* `PATCH /api/albums/:album_id/photo_id/comments/:id` - edit a comment on a photo
-* `DELETE /api/albums/:album_id/photo_id/comments/:id` - delete a comment on a photo
+* `GET /api/albums/:album_id/:photo_id/comments` - returns relevant comments on a photo
+* `GET /api/albums/:album_id/:photo_id/comments/:id` - returns a comment on a photo
+* `POST /api/albums/:album_id/:photo_id/comments` - post a comment on a photo
+* `PATCH /api/albums/:album_id/:photo_id/comments/:id` - edit a comment on a photo
+* `DELETE /api/albums/:album_id/:photo_id/comments/:id` - delete a comment on a photo
 
 ### `likes`
 * `POST /api/posts/:post_id/likes` - like a post
