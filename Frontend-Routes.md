@@ -1,10 +1,34 @@
+# Frontend Routes
+* `Root`
+    * `App`
+        * `NavBar`
+
+The following routes, defined in App, will be rendered below `NavBar`. 
+
 * `/`
+    * `Splash`
 * `/signup`
+    * `SessionForm`
 * `/login`
+    * `SessionForm`
 * `/feed`
-
-***
-### Profile
-
+    * `PostIndex`
+        * `PostIndexItem`
 * `/users/:userId`
-    - adsfasdf
+    * `ProfileComponent`
+    * `PostIndex`
+        * `PostIndexItem`
+* `/posts/new`
+    * `PostForm`
+* `/posts/:postId/edit`
+    * `PostForm`
+* `/albums/new`
+    * `AlbumForm`
+* `/albums/:albumId`
+    * `AlbumShow`
+* `/albums/:albumId/photos/new`
+    * `PhotoForm`
+* `/albums/:albumId/photos/:photoId`
+    * `PhotoShow`
+* `/albums/:albumId/photos/:photoId/edit`
+    * `PhotoForm`
