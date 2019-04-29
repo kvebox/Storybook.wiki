@@ -23,8 +23,8 @@ The following routes, defined in App, will be rendered below `NavBar` and `SideB
 * `/users/:userId`
     * `ProfileComponent`
         * `BioWidget`
-        * `PhotoWidget` (photos only)
-        * `FriendWidget`(photos only)
+        * `PhotosWidget` (photos only)
+        * `FriendsWidget`(photos only)
     * `PostsContainer`
         * `PostWidget`
         * `PostIndex`
@@ -42,8 +42,11 @@ The following routes, defined in App, will be rendered below `NavBar` and `SideB
 * `/users/:userId/friends`
     * `FriendsComponent`
         * `FriendDetailItem`
+    * PhotosWidget
 
 ### Album + Photo Pages
+* `users/:userId/albums`
+    * `AlbumShow`
 * `users/:userId/albums/new`
     * `AlbumForm`
 * `users/:userId/albums/:albumId`
