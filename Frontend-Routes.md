@@ -15,7 +15,7 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
 * `/feed`
     * `PostIndex`
         * `PostIndexItem`
-    * `FriendComponent` (sidebar, name + profile photo)
+    * `FriendSidebarComponent` (sidebar, name + profile photo)
         * `FriendIndexItem`
     * `PostWidget`
 * `/users/:userId`
@@ -23,23 +23,21 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
     * `PostWidget`
     * `PostIndex`
         * `PostIndexItem`
-    * `FriendComponent` (sidebar, name + profile photo)
+    * `FriendSidebarComponent` (sidebar, name + profile photo)
         * `FriendIndexItem`
-    * `PhotoWidget`
-        * `PhotoIndexItem`
-    * `FriendWidget`
-        * `FriendIndexItem` (photo only)
-
-### Friends Page
-* `/users/:userId/friends`
-    * `FriendsComponent`
-        * `FriendIndexItem`
+    * `PhotoWidget` (photos only)
+    * `FriendWidget`(photos only)
 
 ### Post Widget
 * `/posts/new`
     * `PostForm`
 * `/posts/:postId/edit`
     * `PostForm`
+
+### Friends Page
+* `/users/:userId/friends`
+    * `FriendsComponent`
+        * `FriendDetailItem`
 
 ### Album + Photo Pages
 * `/albums/new`
