@@ -33,7 +33,6 @@ The following routes, defined in App, will be rendered below `NavBar` and `SideB
         * `FriendIndexItem` (name + profile photo)
 
 ### Post Widget 
-(based on who is logged in + where posting, will show different form)
 * `/posts/new`
     * `PostForm`
 * `/posts/:postId/edit`
