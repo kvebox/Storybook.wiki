@@ -81,11 +81,21 @@
 * index photo_id
 * index comment_id 
 
+### `album`
+|   column_name   | data_type |   content   |
+|:-----------:|:---------:|:-----------:|
+|      id     |  integer  | primary key |
+|   author_id   |  integer  |   not null  |
+
+* index author_id
+
 ### `photo`
 |   column_name   | data_type |   content   |
 |:-----------:|:---------:|:-----------:|
 |      id     |  integer  | primary key |
-|   user_id   |  integer  |   not null  |
+|   album_id   |  integer  |   not null  |
+
+* index album_id
 
 ***
 ***
