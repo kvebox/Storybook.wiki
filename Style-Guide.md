@@ -5,3 +5,5 @@ Grayboxed FB base:
 ![Profile](https://2.bp.blogspot.com/-udVjk7clGqA/XMcfYZXrrlI/AAAAAAAABTM/-9ln5YzXlK0uDeAGP9ofS4InhrLsd07ogCLcBGAs/s1600/profile.png)
 
 ![Feed](https://4.bp.blogspot.com/-J4zhDlbA7hk/XMcfYcbYE2I/AAAAAAAABTI/eA8UmNACPT8ni9bH2SmzM8v2DgnIOgCLQCLcBGAs/s1600/feed.png)
+
+The real fb consists of multiple widgets that live within multiple levels of sidebars with the feed being at the lowest level. feed -> widgets sidebar -> friends sidebar, nav sidebar (not visible on profile), header. 
