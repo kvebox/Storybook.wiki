@@ -1,3 +1,5 @@
+Currently-unnamed-project is a modified Facebook clone, an online social media and social networking site, that allows users to create public posts to be shared with a personal network they've approved.
+
 ### 0. Schedule + revisions! (4/28/2019, 2 days)
 * Project Proposal
 * Wireframes
@@ -12,35 +14,52 @@
 
 ***
 
+* Art direction
+* References
+* Design mockups
+
+### 3. Post CRUD and NewsFeed (5/3/2019, 2 days)
+* Users have profile pages
+* Users can create, edit, delete posts
+* Users have a newsfeed
+* Users can post on other users' walls
+
+***
+
 * Profile images (at least 5)
 * Design landing page image
 
-### 3. Post CRUD (5/3/2019, 2 days)
-* Users have profile pages
-* Users can create, edit, delete posts
+### 4. Friending (5/5/2019, 2 days)
+* Users can send requests to other users
+* Users can accept requests 
+* Friends will be displayed in the sidebar + on profiles 
+* Friends will show up on profiles
 
 ***
 
 * color schemes, light + dark, variants
 * patterns + icon sketches
 
-### 4. Comments + Likes (5/5/2019, 1 day)
-* Users can comment on each other's walls
-* Users can like comments, posts
+### 5. Comments + Likes (5/7/2019, 1 day)
+* Users can comment on posts in their feed
+* Users can comment on posts on each other's walls
+* Users can like comments, posts, (photos)
 
 ***
 
 * iconography!
+* logo
 
-### 5. Friending (5/6/2019, 2 days)
-* Users can send requests to other users
-* Users can accept requests 
-* Friends will show up on profiles
+### 6. Photos + Albums (5/8/2019, 1 day)
+* Users can have albums
+* Users can add, edit, delete photos in albums
+* Users have a photos widget
 
-### 6. Newsfeed (5/7/2019, 1 days)
-* Users have newsfeeds
-* Users' friends posts will show up on their respective newsfeeds
+***
+
+* Catchup + cleanup for any missing assets!
 
 ### 7. Clean up + Edits (5/9/2019, 1 days)
+* Production README
 
 
