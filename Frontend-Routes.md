@@ -26,6 +26,7 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
     * `FriendComponent` (sidebar, name + profile photo)
         * `FriendIndexItem`
     * `PhotoWidget`
+        * `PhotoIndexItem`
     * `FriendWidget`
         * `FriendIndexItem` (photo only)
 
@@ -40,7 +41,7 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
 * `/posts/:postId/edit`
     * `PostForm`
 
-### Photo Widget
+### Album + Photo Pages
 * `/albums/new`
     * `AlbumForm`
 * `/albums/:albumId`
