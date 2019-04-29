@@ -2,9 +2,10 @@
 * `Root`
     * `App`
         * `NavBar`
+        * `SideBar`
         * `MainComponent`
 
-The following routes, defined in App, will be rendered below `NavBar`, within `MainComponent`. 
+The following routes, defined in App, will be rendered below `NavBar` and `SideBar`, within `MainComponent`. 
 
 * `/`
     * `Splash`
