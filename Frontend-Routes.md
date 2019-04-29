@@ -13,22 +13,25 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
 * `/login`
     * `SessionForm`
 * `/feed`
-    * `PostIndex`
-        * `PostIndexItem`
-    * `FriendSidebarComponent` (sidebar, name + profile photo)
-        * `FriendIndexItem`
-    * `PostWidget`
+    * `PostsContainer`
+        * `PostWidget`
+        * `PostIndex`
+            * `PostIndexItem`
+    * `FriendSidebarComponent` 
+        * `FriendIndexItem` (name + profile photo)
 * `/users/:userId`
     * `ProfileComponent`
-    * `PostWidget`
-    * `PostIndex`
-        * `PostIndexItem`
-    * `FriendSidebarComponent` (sidebar, name + profile photo)
-        * `FriendIndexItem`
-    * `PhotoWidget` (photos only)
-    * `FriendWidget`(photos only)
+        * `BioWidget`
+        * `PhotoWidget` (photos only)
+        * `FriendWidget`(photos only)
+    * `PostsContainer`
+        * `PostWidget`
+        * `PostIndex`
+            * `PostIndexItem`
+    * `FriendSidebarComponent` 
+        * `FriendIndexItem` (name + profile photo)
 
-### Post Widget
+### Post Widget (based on who is logged in + where posting, will show different form)
 * `/posts/new`
     * `PostForm`
 * `/posts/:postId/edit`
@@ -40,13 +43,15 @@ The following routes, defined in App, will be rendered below `NavBar`, within `M
         * `FriendDetailItem`
 
 ### Album + Photo Pages
-* `/albums/new`
+* `users/:userId/albums/new`
     * `AlbumForm`
-* `/albums/:albumId`
+* `users/:userId/albums/:albumId`
     * `AlbumShow`
-* `/albums/:albumId/photos/new`
+        * `PhotoContainer`
+            * `PhotoIndexItem`
+* `users/:userId/albums/:albumId/photos/new`
     * `PhotoForm`
-* `/albums/:albumId/photos/:photoId`
+* `users/:userId/albums/:albumId/photos/:photoId`
     * `PhotoShow`
-* `/albums/:albumId/photos/:photoId/edit`
+* `users/:userId/albums/:albumId/photos/:photoId/edit`
     * `PhotoForm`
