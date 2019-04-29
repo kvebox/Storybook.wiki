@@ -9,7 +9,8 @@
         last_name: "J",
         birthday: "1/1/11",
         gender: "F",
-        authoredPostIds: [1, 3],        
+        authoredPostIds: [1, 3],
+        createdAlbumsId: 1,        
       },
       2: {
         id: 2,
@@ -60,6 +61,22 @@
       3: {
         likerId: 2,
         postId: 3,
+      },
+    },
+    albums: {
+      1: {
+        authorId: 1,
+        containedPhotosId: [1,2]
+      },
+    },
+    photos: {
+      1: {
+        albumId: 1,
+        photoUrl: "vhjoh.com/1.png",
+      },
+      2: {
+        albumId: 2,
+        photoUrl: "vhjoh.com/2.png",
       },
     }
   },
