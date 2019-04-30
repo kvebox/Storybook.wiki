@@ -36,6 +36,7 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 ### 4. Post CRUD (5/5/2019, 1 days)
 * Users can create, edit, delete posts
 * Users can post on other users' walls
+* Users have basic newsfeeds
 
 ***
 
