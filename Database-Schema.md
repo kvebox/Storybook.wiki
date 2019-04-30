@@ -30,8 +30,8 @@
 |      `created_at`     |   datetime  |     not null        |
 |      `updated_at`     |   datetime  |     not null        |
 
-
-* index `[friender_id, friended_id]`
+* index `friender_id`, `friended_id`
+* (`[friender_id, friended_id]`), unique: true
 * `friender_id` references `users`
 * `friended_id` references `users`
 
@@ -48,6 +48,7 @@
 |      `updated_at`     |   datetime  |     not null        |
 
 * index on `[requestor_id, requested_id]`
+* (`[requestor_id, requested_id]`), unique: true
 * `requestor_id` references `users`
 * `requested_id` references `users`
 ***
@@ -116,7 +117,6 @@
 |:-----------:|:---------:|:-----------:|
 |      `id`     |  integer  | primary key |
 |   `album_id`   |  integer  |   not null, indexed, foreign key  |
-|   `url`   |  string  |   not null  |
 |      `created_at`     |   datetime  |     not null        |
 |      `updated_at`     |   datetime  |     not null        |
 
