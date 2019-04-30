@@ -30,10 +30,9 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 * patterns + icon sketches
 
 
-### 4. Post CRUD and NewsFeed (5/5/2019, 2 days)
+### 4. Post CRUD (5/5/2019, 1 days)
 * Users have profile pages
 * Users can create, edit, delete posts
-* Users have a newsfeed
 * Users can post on other users' walls
 
 ***
@@ -41,17 +40,22 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 * Profile images (at least 5)
 * Design landing page image
 
-### 5. Comments + Likes (5/7/2019, 1 day)
+### 5. Comments + Likes (5/6/2019, 1 day)
 * Users can comment on posts in their feed
 * Users can comment on posts on each other's walls
 * Users can like comments, posts, (photos)
+
+
+### 6. Newsfeed (5/7/2019, 1 day)
+* Users have newsfeed
+* Users' friends' posts show up on their respective newsfeeds
 
 ***
 
 * iconography!
 * logo
 
-### 6. Photos + Albums (5/8/2019, 1 day)
+### 7. Photos + Albums (5/8/2019, 1 day)
 * Users can have albums
 * Users can add, edit, delete photos in albums
 * Users have a photos widget
@@ -60,7 +64,7 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 
 * Catchup + cleanup for any missing assets!
 
-### 7. Clean up + Edits (5/9/2019, 1 days)
+### 8. Clean up + Edits (5/9/2019, 1 days)
 * Production README
 
 
