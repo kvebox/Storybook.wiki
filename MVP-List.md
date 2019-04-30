@@ -8,9 +8,11 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 ### 1. Hosting on Heroku (4/30/2019)
 
 ### 2. New account creation, login, and guest/demo login (5/1/2019, 2 days)
+* Splash page:
 * Users can sign up, login, logout
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (view profiles, create posts)
+* Users have VERY basic profile pages
 
 ***
 
@@ -19,6 +21,7 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 * Design mockups
 
 ### 3. Friending (5/3/2019, 2 days)
+* Users have profile pages
 * Users can send requests to other users
 * Users can accept requests 
 * Friends will be displayed in the sidebar + on profiles 
@@ -31,7 +34,6 @@ Currently-unnamed-project is a modified Facebook clone, an online social media a
 
 
 ### 4. Post CRUD (5/5/2019, 1 days)
-* Users have profile pages
 * Users can create, edit, delete posts
 * Users can post on other users' walls
 
